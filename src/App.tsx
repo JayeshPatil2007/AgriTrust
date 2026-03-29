@@ -1,3 +1,5 @@
+import Splash from "./pages/Splash";
+
 export default function App() {
-  return <h1>Hello AgriTrust 🚀</h1>;
+  return <Splash />;
 }
